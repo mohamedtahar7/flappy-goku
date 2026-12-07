@@ -1,0 +1,40 @@
+.gameFrame {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background-color: #111827;
+  cursor: pointer;
+}
+
+.bgLayer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("https://cdnb.artstation.com/p/assets/images/images/063/321/915/large/farkhan-naji-cubi-cubi.jpg?1685277053");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  z-index: 1;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.shake {
+  animation: shakeScreen 0.25s linear both;
+}
+
+@keyframes shakeScreen {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  25% {
+    transform: translate3d(-6px, 0, 0);
+  }
+  75% {
+    transform: translate3d(6px, 0, 0);
+  }
+}

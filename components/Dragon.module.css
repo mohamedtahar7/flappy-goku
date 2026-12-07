@@ -1,0 +1,43 @@
+.dragonWrapper {
+  position: absolute;
+  left: 190px;
+  width: 124px;
+  height: 124px;
+  z-index: 20;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.spriteImg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  pointer-events: none;
+}
+
+.hoverIdle {
+  animation: idleFloat 0.65s ease-in-out infinite alternate;
+}
+
+.flapBoost {
+  animation: jumpPop 0.2s ease-out 1;
+}
+
+@keyframes idleFloat {
+  0% {
+    transform: translateY(-3px);
+  }
+  100% {
+    transform: translateY(3px);
+  }
+}
+
+@keyframes jumpPop {
+  0% {
+    transform: translateY(-8px) scale(1.06);
+  }
+  100% {
+    transform: translateY(0) scale(1);
+  }
+}
